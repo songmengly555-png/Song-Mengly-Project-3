@@ -1,0 +1,63 @@
+body {
+  background: radial-gradient(circle at top right, #6a0dad, #000);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(0,0,0,0.6);
+}
+
+.navbar-brand {
+  background: #2bbcff;
+  padding: 8px 20px;
+  font-weight: bold;
+  color: #000 !important;
+}
+
+/* Sections */
+.section {
+  padding: 100px 0;
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+}
+
+/* Skills */
+.skills {
+  margin-top: 20px;
+}
+
+.skill {
+  border: 1px solid #ccc;
+  padding: 8px 15px;
+  border-radius: 20px;
+  margin: 5px;
+  display: inline-block;
+}
+
+/* Experience */
+.exp-list li {
+  margin: 10px 0;
+  list-style: none;
+  position: relative;
+  padding-left: 25px;
+}
+
+.exp-list li::before {
+  content: "➤";
+  position: absolute;
+  left: 0;
+  color: #2bbcff;
+}
+
+/* Images */
+img {
+  transition: 0.3s;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
